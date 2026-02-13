@@ -1,0 +1,70 @@
+---
+import CardPlayButton from "./CardPlayButton.astro"
+import EBadge from "./EBadge.astro"
+const {bigText, smallText, photo, photodescript, shape, explicit} = Astro.props
+---
+    <div class="card">
+				<img class={shape} src={photo} alt={photodescript} />
+				<h3>{bigText}</h3>
+				<p>
+                    {explicit && (<EBadge />)}
+                    {smallText}</p>
+                <div class="hider">
+                  <CardPlayButton />  
+                </div>
+                
+	</div>
+
+    <style>
+.card {
+    display: block;
+  width: 150px;
+  height: fit-content;
+  background-color: rgb(30, 30, 30);
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10%;
+  transition: 0.5s;
+  
+.hider{
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+}
+.card:hover {
+  background-color: rgb(35, 35, 35);
+  cursor: pointer;
+  transform:scale(1.1);
+  .hider{
+    transform: translateY(20px);
+    opacity: 1;
+}
+}
+img{
+   width: 150px;
+  height: 150px;
+  object-fit: cover;
+  
+}
+.round{
+    border-radius: 100%;
+}
+.square{
+    border-radius: 2%;
+}
+
+h2 {
+  text-decoration: none;
+  max-width: 15ch;
+  text-wrap: auto;
+}
+h2:hover {
+  text-decoration: underline;
+}
+
+.p {
+  color: darkgray;
+}
+
+    </style>

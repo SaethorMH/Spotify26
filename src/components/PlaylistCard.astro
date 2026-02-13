@@ -1,0 +1,25 @@
+---
+const{ colo, name, im } =Astro.props
+
+---
+
+<div >
+    <img src={im}  alt="">
+    <h2>{name}</h2>
+</div>
+<style>
+    div{
+      
+        padding: 20px;
+        margin: 10px;
+        border-radius: 10%;
+        transition: all 0.2s ease-out;
+    }
+    img{
+        border: solid 40px pink;
+        width: 150px;
+        height: 150px;
+        border-radius: 5%;
+        
+    }
+</style>

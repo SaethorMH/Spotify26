@@ -1,0 +1,33 @@
+---
+const { title, flavor, link, linktext} = Astro.props
+---
+<div>
+    <h3>
+        {title}
+    </h3>
+    <p>
+        {flavor}
+    </p>
+    <a href={link}>{linktext}</a>
+</div>
+
+<style>
+    div{
+        width: 100%;
+        background-color: rgb(17, 17, 17);
+        padding: 10px;
+    }
+    p{
+        
+        padding: 10px;
+    }
+    a{
+        text-decoration: none;
+        font-size: 0.8rem;
+        font-weight: 800;
+        color: black;
+        background-color:white;
+        padding:5px;
+        border-radius:20px;
+    }
+</style>

@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat";
+  /* border: dashed 4px orange; */
+}
+header {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  height: 40px;
+}
+.grid_1-3 {
+  display: grid;
+
+  grid-template-columns: 1fr 3fr;
+  margin: auto;
+}
+.sidebar {
+  border: 2px darkgray solid;
+  border-radius: 10px;
+  background-color: rgb(30, 30, 30);
+}
+.mains {
+  background-color: rgb(15, 15, 15);
+  max-height: 600px;
+  overflow-y: scroll;
+}
+section {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  scrollbar-width: none;
+  overflow-y: hidden;
+  white-space: nowrap;
+  gap: 20px;
+}
+section > * {
+  flex-shrink: 0;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+:root {
+  background-color: rgb(23, 23, 23);
+  color: rgb(236, 236, 236);
+}
+.grid_1-3 > article,
+.mains,
+.sidebar {
+  min-width: 0; /* <- critical: prevents children from forcing the column wider */
+}
+
+/* .album {
+  width: 300px;
+  background-color: rgb(30, 30, 30);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10%;
+} */
+/* .album:hover {
+  background-color: rgb(35, 35, 35);
+  cursor: pointer;
+} */
+/* .albumcover {
+  width: 100%;
+}
+.albumname {
+  text-decoration: none;
+  max-width: 120px;
+}
+.albumname:hover {
+  text-decoration: underline;
+}
+
+.artistname {
+  color: darkgray;
+} */
+
+/* .artist {
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10%;
+}
+.artistcover {
+  border-radius: 100%;
+} */

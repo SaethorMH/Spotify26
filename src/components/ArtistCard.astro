@@ -1,0 +1,50 @@
+---
+import CardPlayButton from "./CardPlayButton.astro"
+
+const { artistName,artistCover} = Astro.props
+---
+<div class="artist">
+	<img class="artistcover" src={artistCover} alt="jonasbrothers">
+	<h3 class="name">{artistName}</h3>
+	<p>Artist</p>
+
+    <div class="hider">
+                  <CardPlayButton />  
+                </div>
+</div>
+<style>
+.artist {
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10%;
+  transition: all 0.2s ease-out;
+  .hider{
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+    }
+}
+.artist:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    .hider{
+    transform: translateY(20px);
+    opacity: 1;
+}
+}
+.artistcover {
+    width: 150px;
+  height: 150px;
+  border-radius: 100%;
+}
+.name{
+    
+    font-weight: bold;
+}
+.name:hover{
+    text-decoration: underline;
+}
+p{
+    color: darkgrey;
+}
+
+</style>

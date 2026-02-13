@@ -1,0 +1,57 @@
+---
+import CardPlayButton from "./CardPlayButton.astro"
+const {albumName, artistName,albumCover} = Astro.props
+---
+    <div class="album">
+				<img class="albumcover" src={albumCover} alt="mileyalbum" />
+				<h3 class="albumname">{albumName}</h3>
+				<p class="artistname">{artistName}</p>
+                <div class="hider">
+                  <CardPlayButton />  
+                </div>
+                
+	</div>
+
+    <style>
+.album {
+    display: block;
+  width: 150px;
+  height: fit-content;
+  background-color: rgb(30, 30, 30);
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10%;
+  
+.hider{
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+}
+.album:hover {
+  background-color: rgb(35, 35, 35);
+  cursor: pointer;
+  .hider{
+    transform: translateY(20px);
+    opacity: 1;
+}
+}
+.albumcover {
+   width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+.albumname {
+  text-decoration: none;
+  max-width: 15ch;
+  text-wrap: auto;
+}
+.albumname:hover {
+  text-decoration: underline;
+}
+
+.artistname {
+  color: darkgray;
+}
+
+    </style>

@@ -1,0 +1,34 @@
+---
+const {title, link} = Astro.props
+---
+
+<div>
+<h2>{title}</h2>
+    <a href={link}>vis alle</a>
+</div>
+    
+			<section>
+				<slot />
+			</section>
+
+
+<style>
+	div{
+		display: flex;
+		justify-content: space-between;
+	}
+	h2{
+		font-size: 25px;
+		font-weight: light;
+	}
+	section {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll; /* this is the secret sauce */
+  scrollbar-width: none;
+  overflow-y: hidden; /* no need for vertical scroll */
+  white-space: nowrap; /* optional, depends on your content */
+  gap: 20px;
+}
+</style>

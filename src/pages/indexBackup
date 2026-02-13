@@ -1,0 +1,229 @@
+---
+import "../styles/global.css"
+import AlbumCard from "./components/AlbumCard.astro"
+import ArtistCard from "./components/ArtistCard.astro"
+import PlaylistCard from "./components/PlaylistCard.astro"
+import MasterCard from "./components/MasterCard.astro"
+import Section from "./components/Section.astro"
+import SidebarCTA from "./components/SidebarCTA.astro"
+---
+
+<html lang="en">
+	
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	</head>
+	<body>
+		<header>
+<p>Spotify</p>
+<input input-type="text" placeholder="Search" style="background-color: rgb(36, 36, 36);border-color:darkgrey;color:grey;border-radius:20px;">
+<p>login</p>
+		</header>
+	<main class="grid_1-3">
+	<article class="sidebar">
+		<SidebarCTA 
+		title="Create your own Playlist"
+		flavor="it's easy we'll help you"
+		link="./playlist"
+		linktext="Create playlist"
+		/>
+
+
+	</article>
+	<article class="mains">
+		<h1>Your Library</h1>
+			<Section title="Top Albums"
+			link="#">
+				
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"
+			albumName="BangerZZ"
+			artistName="Miley Cyrus"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+			albumName="Rebirth"
+			artistName="Lil Wayne"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill"
+			albumName="The Greates Hits Collection"
+			artistName="Alan Jackson"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"
+			albumName="BangerZZ"
+			artistName="Miley Cyrus"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+			albumName="Rebirth"
+			artistName="Lil Wayne"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill"
+			albumName="The Greates Hits Collection"
+			artistName="Alan Jackson"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"
+			albumName="BangerZZ"
+			artistName="Miley Cyrus"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+			albumName="Rebirth"
+			artistName="Lil Wayne"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill"
+			albumName="The Greates Hits Collection"
+			artistName="Alan Jackson"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"
+			albumName="BangerZZ"
+			artistName="Miley Cyrus"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+			albumName="Rebirth"
+			artistName="Lil Wayne"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill"
+			albumName="The Greates Hits Collection"
+			artistName="Alan Jackson"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill"
+			albumName="BangerZZ"
+			artistName="Miley Cyrus"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+			albumName="Rebirth"
+			artistName="Lil Wayne"
+			/>
+			<AlbumCard 
+			albumCover="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill"
+			albumName="The Greates Hits Collection"
+			artistName="Alan Jackson"
+			/>
+			
+			
+			
+			</Section>
+			
+		
+			<Section title="Top Artists"
+			link="#">
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill"
+					artistName="Jonas Brothers"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"
+					artistName="Rihanna"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+					artistName="Lil wayne"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill"
+					artistName="Jonas Brothers"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"
+					artistName="Rihanna"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+					artistName="Lil wayne"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill"
+					artistName="Jonas Brothers"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"
+					artistName="Rihanna"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+					artistName="Lil wayne"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill"
+					artistName="Jonas Brothers"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"
+					artistName="Rihanna"
+				/>
+				<ArtistCard 
+					artistCover="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+					artistName="Lil wayne"
+				/>
+				
+			
+				
+
+			</Section>
+		
+		
+			<Section title="Latest Playlists"
+			link="#">
+				<PlaylistCard 
+					
+					im="https://via.assets.so/album.png?id=8&q=95&w=360&h=360&fit=fill"
+					name="Mellow yellow"
+				/>
+				
+				
+			
+				
+
+			</Section>
+			<Section title="Master Cards">
+				<MasterCard
+				photo="https://via.assets.so/album.png?id=7&q=95&w=360&h=360&fit=fill"
+
+				bigText="TITLE"
+				smallText="small text" explicit/>
+
+				<MasterCard
+				photo="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill"
+
+				bigText="TITLE2"
+				smallText="small text" shape="round"/>
+				
+				<MasterCard
+				photo="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill"
+
+				bigText="TITLE3"
+				smallText="small text"/>
+				
+			</Section>
+	</article>
+		
+	</main>
+	<footer>
+<promobar>
+	<p>SUBSCRIBE HER</p>
+</promobar>
+	</footer>
+
+	</body>
+</html>
